@@ -103,6 +103,10 @@ Se incluye el documento con el desarrollo de los modelos, el pasaje a tablas y e
    flutter run
    ```
 
-## Estado del proyecto
+## Autor
 
-Proyecto académico desarrollado en el marco de la carrera Analista de Sistemas, correspondiente al obligatorio de Aplicaciones Móviles en Flutter.
+**Mauricio Rodriguez**
+
+GitHub: [@MauriRodMal](https://github.com/MauriRodMal)
+
+Repositorio: [Sistema-Gestion-Entrenamiento-y-Nutricion](https://github.com/MauriRodMal/Sistema-Gestion-Entrenamiento-y-Nutricion)
